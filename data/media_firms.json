@@ -1,0 +1,673 @@
+[
+  {
+    "company": "JioStar",
+    "candidate_slugs": [
+      "jiostar"
+    ]
+  },
+  {
+    "company": "Disney Star",
+    "candidate_slugs": [
+      "disneystar",
+      "disney-star"
+    ]
+  },
+  {
+    "company": "Viacom18",
+    "candidate_slugs": [
+      "viacom18"
+    ]
+  },
+  {
+    "company": "Sony Pictures Networks India",
+    "candidate_slugs": [
+      "sonypicturesnetworksindia",
+      "sony-pictures-networks-india",
+      "sonypictures"
+    ]
+  },
+  {
+    "company": "Zee Entertainment",
+    "candidate_slugs": [
+      "zeeentertainment",
+      "zee-entertainment",
+      "zee"
+    ]
+  },
+  {
+    "company": "Netflix",
+    "candidate_slugs": [
+      "netflix"
+    ]
+  },
+  {
+    "company": "Amazon Prime Video",
+    "candidate_slugs": [
+      "amazonprimevideo",
+      "amazon-prime-video"
+    ]
+  },
+  {
+    "company": "Amazon MGM Studios",
+    "candidate_slugs": [
+      "amazonmgmstudios",
+      "amazon-mgm-studios"
+    ]
+  },
+  {
+    "company": "MUBI",
+    "candidate_slugs": [
+      "mubi"
+    ]
+  },
+  {
+    "company": "Lionsgate",
+    "candidate_slugs": [
+      "lionsgate"
+    ]
+  },
+  {
+    "company": "Warner Bros Discovery",
+    "candidate_slugs": [
+      "warnerbrosdiscovery",
+      "warner-bros-discovery"
+    ]
+  },
+  {
+    "company": "Paramount",
+    "candidate_slugs": [
+      "paramount"
+    ]
+  },
+  {
+    "company": "BBC Studios",
+    "candidate_slugs": [
+      "bbcstudios",
+      "bbc-studios"
+    ]
+  },
+  {
+    "company": "Banijay Asia",
+    "candidate_slugs": [
+      "banijayasia",
+      "banijay-asia"
+    ]
+  },
+  {
+    "company": "Endemol Shine India",
+    "candidate_slugs": [
+      "endemolshineindia",
+      "endemol-shine-india",
+      "endemolshine"
+    ]
+  },
+  {
+    "company": "Applause Entertainment",
+    "candidate_slugs": [
+      "applauseentertainment",
+      "applause-entertainment",
+      "applause"
+    ]
+  },
+  {
+    "company": "T-Series",
+    "candidate_slugs": [
+      "tseries"
+    ]
+  },
+  {
+    "company": "Yash Raj Films",
+    "candidate_slugs": [
+      "yashrajfilms",
+      "yash-raj-films"
+    ]
+  },
+  {
+    "company": "Dharma Productions",
+    "candidate_slugs": [
+      "dharmaproductions",
+      "dharma-productions",
+      "dharma"
+    ]
+  },
+  {
+    "company": "Red Chillies Entertainment",
+    "candidate_slugs": [
+      "redchilliesentertainment",
+      "red-chillies-entertainment",
+      "redchillies"
+    ]
+  },
+  {
+    "company": "Excel Entertainment",
+    "candidate_slugs": [
+      "excelentertainment",
+      "excel-entertainment",
+      "excel"
+    ]
+  },
+  {
+    "company": "Emmay Entertainment",
+    "candidate_slugs": [
+      "emmayentertainment",
+      "emmay-entertainment",
+      "emmay"
+    ]
+  },
+  {
+    "company": "Balaji Telefilms",
+    "candidate_slugs": [
+      "balajitelefilms",
+      "balaji-telefilms"
+    ]
+  },
+  {
+    "company": "Saregama",
+    "candidate_slugs": [
+      "saregama"
+    ]
+  },
+  {
+    "company": "Pocket Aces",
+    "candidate_slugs": [
+      "pocketaces",
+      "pocket-aces"
+    ]
+  },
+  {
+    "company": "The Viral Fever",
+    "candidate_slugs": [
+      "theviralfever",
+      "the-viral-fever"
+    ]
+  },
+  {
+    "company": "TVF",
+    "candidate_slugs": [
+      "tvf"
+    ]
+  },
+  {
+    "company": "FilterCopy",
+    "candidate_slugs": [
+      "filtercopy"
+    ]
+  },
+  {
+    "company": "Dice Media",
+    "candidate_slugs": [
+      "dicemedia",
+      "dice-media",
+      "dice"
+    ]
+  },
+  {
+    "company": "Only Much Louder",
+    "candidate_slugs": [
+      "onlymuchlouder",
+      "only-much-louder"
+    ]
+  },
+  {
+    "company": "OML",
+    "candidate_slugs": [
+      "oml"
+    ]
+  },
+  {
+    "company": "Conde Nast India",
+    "candidate_slugs": [
+      "condenastindia",
+      "conde-nast-india",
+      "condenast"
+    ]
+  },
+  {
+    "company": "Hearst",
+    "candidate_slugs": [
+      "hearst"
+    ]
+  },
+  {
+    "company": "Vice Media",
+    "candidate_slugs": [
+      "vicemedia",
+      "vice-media",
+      "vice"
+    ]
+  },
+  {
+    "company": "BuzzFeed",
+    "candidate_slugs": [
+      "buzzfeed"
+    ]
+  },
+  {
+    "company": "Group Nine",
+    "candidate_slugs": [
+      "groupnine",
+      "group-nine",
+      "nine"
+    ]
+  },
+  {
+    "company": "Vox Media",
+    "candidate_slugs": [
+      "voxmedia",
+      "vox-media",
+      "vox"
+    ]
+  },
+  {
+    "company": "Inshorts",
+    "candidate_slugs": [
+      "inshorts"
+    ]
+  },
+  {
+    "company": "Dailyhunt",
+    "candidate_slugs": [
+      "dailyhunt"
+    ]
+  },
+  {
+    "company": "ShareChat",
+    "candidate_slugs": [
+      "sharechat"
+    ]
+  },
+  {
+    "company": "Moj",
+    "candidate_slugs": [
+      "moj"
+    ]
+  },
+  {
+    "company": "Pratilipi",
+    "candidate_slugs": [
+      "pratilipi"
+    ]
+  },
+  {
+    "company": "Kuku FM",
+    "candidate_slugs": [
+      "kukufm",
+      "kuku-fm"
+    ]
+  },
+  {
+    "company": "Pocket FM",
+    "candidate_slugs": [
+      "pocketfm",
+      "pocket-fm"
+    ]
+  },
+  {
+    "company": "Times Internet",
+    "candidate_slugs": [
+      "timesinternet",
+      "times-internet"
+    ]
+  },
+  {
+    "company": "NDTV",
+    "candidate_slugs": [
+      "ndtv"
+    ]
+  },
+  {
+    "company": "India Today Group",
+    "candidate_slugs": [
+      "indiatodaygroup",
+      "india-today-group",
+      "today"
+    ]
+  },
+  {
+    "company": "Network18",
+    "candidate_slugs": [
+      "network18"
+    ]
+  },
+  {
+    "company": "HT Media",
+    "candidate_slugs": [
+      "htmedia",
+      "ht-media",
+      "ht"
+    ]
+  },
+  {
+    "company": "The Quint",
+    "candidate_slugs": [
+      "thequint",
+      "the-quint"
+    ]
+  },
+  {
+    "company": "Scroll",
+    "candidate_slugs": [
+      "scroll"
+    ]
+  },
+  {
+    "company": "Newslaundry",
+    "candidate_slugs": [
+      "newslaundry"
+    ]
+  },
+  {
+    "company": "The Ken",
+    "candidate_slugs": [
+      "theken",
+      "the-ken"
+    ]
+  },
+  {
+    "company": "The Morning Context",
+    "candidate_slugs": [
+      "themorningcontext",
+      "the-morning-context"
+    ]
+  },
+  {
+    "company": "YourStory",
+    "candidate_slugs": [
+      "yourstory"
+    ]
+  },
+  {
+    "company": "Inc42",
+    "candidate_slugs": [
+      "inc42"
+    ]
+  },
+  {
+    "company": "Ogilvy",
+    "candidate_slugs": [
+      "ogilvy"
+    ]
+  },
+  {
+    "company": "WPP",
+    "candidate_slugs": [
+      "wpp"
+    ]
+  },
+  {
+    "company": "Dentsu",
+    "candidate_slugs": [
+      "dentsu"
+    ]
+  },
+  {
+    "company": "Publicis Groupe",
+    "candidate_slugs": [
+      "publicisgroupe",
+      "publicis-groupe",
+      "publicis"
+    ]
+  },
+  {
+    "company": "Leo Burnett",
+    "candidate_slugs": [
+      "leoburnett",
+      "leo-burnett"
+    ]
+  },
+  {
+    "company": "BBDO",
+    "candidate_slugs": [
+      "bbdo"
+    ]
+  },
+  {
+    "company": "DDB Mudra",
+    "candidate_slugs": [
+      "ddbmudra",
+      "ddb-mudra"
+    ]
+  },
+  {
+    "company": "McCann Worldgroup",
+    "candidate_slugs": [
+      "mccannworldgroup",
+      "mccann-worldgroup"
+    ]
+  },
+  {
+    "company": "Havas",
+    "candidate_slugs": [
+      "havas"
+    ]
+  },
+  {
+    "company": "Interpublic Group",
+    "candidate_slugs": [
+      "interpublicgroup",
+      "interpublic-group",
+      "interpublic"
+    ]
+  },
+  {
+    "company": "IPG",
+    "candidate_slugs": [
+      "ipg"
+    ]
+  },
+  {
+    "company": "MullenLowe Lintas",
+    "candidate_slugs": [
+      "mullenlowelintas",
+      "mullenlowe-lintas"
+    ]
+  },
+  {
+    "company": "Schbang",
+    "candidate_slugs": [
+      "schbang"
+    ]
+  },
+  {
+    "company": "FoxyMoron",
+    "candidate_slugs": [
+      "foxymoron"
+    ]
+  },
+  {
+    "company": "Zoo Media",
+    "candidate_slugs": [
+      "zoomedia",
+      "zoo-media",
+      "zoo"
+    ]
+  },
+  {
+    "company": "Kinnect",
+    "candidate_slugs": [
+      "kinnect"
+    ]
+  },
+  {
+    "company": "FCB Kinnect",
+    "candidate_slugs": [
+      "fcbkinnect",
+      "fcb-kinnect"
+    ]
+  },
+  {
+    "company": "22feet Tribal Worldwide",
+    "candidate_slugs": [
+      "22feettribalworldwide",
+      "22feet-tribal-worldwide"
+    ]
+  },
+  {
+    "company": "WATConsult",
+    "candidate_slugs": [
+      "watconsult"
+    ]
+  },
+  {
+    "company": "iProspect",
+    "candidate_slugs": [
+      "iprospect"
+    ]
+  },
+  {
+    "company": "GroupM",
+    "candidate_slugs": [
+      "groupm"
+    ]
+  },
+  {
+    "company": "Mindshare",
+    "candidate_slugs": [
+      "mindshare"
+    ]
+  },
+  {
+    "company": "Wavemaker",
+    "candidate_slugs": [
+      "wavemaker"
+    ]
+  },
+  {
+    "company": "MediaCom",
+    "candidate_slugs": [
+      "mediacom"
+    ]
+  },
+  {
+    "company": "EssenceMediacom",
+    "candidate_slugs": [
+      "essencemediacom"
+    ]
+  },
+  {
+    "company": "Madison World",
+    "candidate_slugs": [
+      "madisonworld",
+      "madison-world"
+    ]
+  },
+  {
+    "company": "Edelman",
+    "candidate_slugs": [
+      "edelman"
+    ]
+  },
+  {
+    "company": "Weber Shandwick",
+    "candidate_slugs": [
+      "webershandwick",
+      "weber-shandwick"
+    ]
+  },
+  {
+    "company": "MSLGroup",
+    "candidate_slugs": [
+      "mslgroup"
+    ]
+  },
+  {
+    "company": "Genesis BCW",
+    "candidate_slugs": [
+      "genesisbcw",
+      "genesis-bcw"
+    ]
+  },
+  {
+    "company": "Adfactors PR",
+    "candidate_slugs": [
+      "adfactorspr",
+      "adfactors-pr"
+    ]
+  },
+  {
+    "company": "Zomato",
+    "candidate_slugs": [
+      "zomato"
+    ]
+  },
+  {
+    "company": "Swiggy",
+    "candidate_slugs": [
+      "swiggy"
+    ]
+  },
+  {
+    "company": "Nykaa",
+    "candidate_slugs": [
+      "nykaa"
+    ]
+  },
+  {
+    "company": "CRED",
+    "candidate_slugs": [
+      "cred"
+    ]
+  },
+  {
+    "company": "Boat",
+    "candidate_slugs": [
+      "boat"
+    ]
+  },
+  {
+    "company": "Mamaearth",
+    "candidate_slugs": [
+      "mamaearth"
+    ]
+  },
+  {
+    "company": "Honasa Consumer",
+    "candidate_slugs": [
+      "honasaconsumer",
+      "honasa-consumer"
+    ]
+  },
+  {
+    "company": "Unacademy",
+    "candidate_slugs": [
+      "unacademy"
+    ]
+  },
+  {
+    "company": "UpGrad",
+    "candidate_slugs": [
+      "upgrad"
+    ]
+  },
+  {
+    "company": "Krafton",
+    "candidate_slugs": [
+      "krafton"
+    ]
+  },
+  {
+    "company": "Nazara Technologies",
+    "candidate_slugs": [
+      "nazaratechnologies",
+      "nazara-technologies"
+    ]
+  },
+  {
+    "company": "Games24x7",
+    "candidate_slugs": [
+      "games24x7"
+    ]
+  },
+  {
+    "company": "Dream11",
+    "candidate_slugs": [
+      "dream11"
+    ]
+  },
+  {
+    "company": "MPL",
+    "candidate_slugs": [
+      "mpl"
+    ]
+  }
+]

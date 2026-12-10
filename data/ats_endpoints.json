@@ -1,0 +1,92 @@
+[
+  {
+    "company": "MUBI",
+    "ats": "ashby",
+    "slug": "mubi",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/mubi"
+  },
+  {
+    "company": "Excel Entertainment",
+    "ats": "greenhouse",
+    "slug": "excel",
+    "url": "https://boards-api.greenhouse.io/v1/boards/excel/jobs"
+  },
+  {
+    "company": "BuzzFeed",
+    "ats": "greenhouse",
+    "slug": "buzzfeed",
+    "url": "https://boards-api.greenhouse.io/v1/boards/buzzfeed/jobs"
+  },
+  {
+    "company": "Vox Media",
+    "ats": "greenhouse",
+    "slug": "voxmedia",
+    "url": "https://boards-api.greenhouse.io/v1/boards/voxmedia/jobs"
+  },
+  {
+    "company": "Hearst",
+    "ats": "greenhouse",
+    "slug": "hearst",
+    "url": "https://boards-api.greenhouse.io/v1/boards/hearst/jobs"
+  },
+  {
+    "company": "Pocket FM",
+    "ats": "lever",
+    "slug": "pocketfm",
+    "url": "https://api.lever.co/v0/postings/pocketfm?mode=json"
+  },
+  {
+    "company": "WPP",
+    "ats": "greenhouse",
+    "slug": "wpp",
+    "url": "https://boards-api.greenhouse.io/v1/boards/wpp/jobs"
+  },
+  {
+    "company": "MediaCom",
+    "ats": "smartrecruiters",
+    "slug": "mediacom",
+    "url": "https://api.smartrecruiters.com/v1/companies/mediacom/postings"
+  },
+  {
+    "company": "Weber Shandwick",
+    "ats": "greenhouse",
+    "slug": "webershandwick",
+    "url": "https://boards-api.greenhouse.io/v1/boards/webershandwick/jobs"
+  },
+  {
+    "company": "CRED",
+    "ats": "lever",
+    "slug": "cred",
+    "url": "https://api.lever.co/v0/postings/cred?mode=json"
+  },
+  {
+    "company": "Swiggy",
+    "ats": "smartrecruiters",
+    "slug": "swiggy",
+    "url": "https://api.smartrecruiters.com/v1/companies/swiggy/postings"
+  },
+  {
+    "company": "Unacademy",
+    "ats": "smartrecruiters",
+    "slug": "unacademy",
+    "url": "https://api.smartrecruiters.com/v1/companies/unacademy/postings"
+  },
+  {
+    "company": "Krafton",
+    "ats": "greenhouse",
+    "slug": "krafton",
+    "url": "https://boards-api.greenhouse.io/v1/boards/krafton/jobs"
+  },
+  {
+    "company": "Ogilvy",
+    "ats": "greenhouse",
+    "slug": "ogilvy",
+    "url": "https://boards-api.greenhouse.io/v1/boards/ogilvy/jobs"
+  },
+  {
+    "company": "Zoo Media",
+    "ats": "greenhouse",
+    "slug": "zoo",
+    "url": "https://boards-api.greenhouse.io/v1/boards/zoo/jobs"
+  }
+]
