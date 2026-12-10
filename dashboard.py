@@ -81,7 +81,7 @@ if search_query:
 st.subheader(f"Matching Opportunities ({len(filtered)})")
 
 st.dataframe(
-    filtered[["company", "title", "track", "location", "tier", "ats", "url", "scraped_at"]],
+    filtered[["company", "seniority", "title", "track", "location", "tier", "ats", "url", "scraped_at"]],
     use_container_width=True,
     hide_index=True,
     column_config={
