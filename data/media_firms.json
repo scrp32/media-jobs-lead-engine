@@ -2,20 +2,35 @@
   {
     "company": "JioStar",
     "candidate_slugs": [
-      "jiostar"
+      "jiostar",
+      "jiostarindia",
+      "jiostar-india",
+      "jiostarin",
+      "jiostar-in",
+      "jiostarhq"
     ]
   },
   {
     "company": "Disney Star",
     "candidate_slugs": [
       "disneystar",
-      "disney-star"
+      "disney-star",
+      "disneystarindia",
+      "disney-star-india",
+      "disneystarin",
+      "disney-star-in",
+      "disneystarhq"
     ]
   },
   {
     "company": "Viacom18",
     "candidate_slugs": [
-      "viacom18"
+      "viacom18",
+      "viacom18india",
+      "viacom18-india",
+      "viacom18in",
+      "viacom18-in",
+      "viacom18hq"
     ]
   },
   {
@@ -23,7 +38,13 @@
     "candidate_slugs": [
       "sonypicturesnetworksindia",
       "sony-pictures-networks-india",
-      "sonypictures"
+      "sonypictures",
+      "sony-pictures",
+      "sonypicturesindia",
+      "sony-pictures-india",
+      "sonypicturesin",
+      "sony-pictures-in",
+      "sonypictureshq"
     ]
   },
   {
@@ -31,74 +52,220 @@
     "candidate_slugs": [
       "zeeentertainment",
       "zee-entertainment",
-      "zee"
+      "zee",
+      "zeeindia",
+      "zee-india",
+      "zeein",
+      "zee-in",
+      "zeehq"
     ]
   },
   {
     "company": "Netflix",
     "candidate_slugs": [
-      "netflix"
+      "netflix",
+      "netflixindia",
+      "netflix-india",
+      "netflixin",
+      "netflix-in",
+      "netflixhq"
     ]
   },
   {
     "company": "Amazon Prime Video",
     "candidate_slugs": [
       "amazonprimevideo",
-      "amazon-prime-video"
+      "amazon-prime-video",
+      "amazonprimevideoindia",
+      "amazon-prime-video-india",
+      "amazonprimevideoin",
+      "amazon-prime-video-in",
+      "amazonprimevideohq"
     ]
   },
   {
     "company": "Amazon MGM Studios",
     "candidate_slugs": [
       "amazonmgmstudios",
-      "amazon-mgm-studios"
+      "amazon-mgm-studios",
+      "amazonmgm",
+      "amazon-mgm",
+      "amazonmgmindia",
+      "amazon-mgm-india",
+      "amazonmgmin",
+      "amazon-mgm-in",
+      "amazonmgmhq"
     ]
   },
   {
     "company": "MUBI",
     "candidate_slugs": [
-      "mubi"
+      "mubi",
+      "mubiindia",
+      "mubi-india",
+      "mubiin",
+      "mubi-in",
+      "mubihq"
     ]
   },
   {
     "company": "Lionsgate",
     "candidate_slugs": [
-      "lionsgate"
+      "lionsgate",
+      "lionsgateindia",
+      "lionsgate-india",
+      "lionsgatein",
+      "lionsgate-in",
+      "lionsgatehq"
     ]
   },
   {
     "company": "Warner Bros Discovery",
     "candidate_slugs": [
       "warnerbrosdiscovery",
-      "warner-bros-discovery"
+      "warner-bros-discovery",
+      "warnerbrosdiscoveryindia",
+      "warner-bros-discovery-india",
+      "warnerbrosdiscoveryin",
+      "warner-bros-discovery-in",
+      "warnerbrosdiscoveryhq"
     ]
   },
   {
     "company": "Paramount",
     "candidate_slugs": [
-      "paramount"
+      "paramount",
+      "paramountindia",
+      "paramount-india",
+      "paramountin",
+      "paramount-in",
+      "paramounthq"
     ]
   },
   {
     "company": "BBC Studios",
     "candidate_slugs": [
       "bbcstudios",
-      "bbc-studios"
+      "bbc-studios",
+      "bbc",
+      "bbcindia",
+      "bbc-india",
+      "bbcin",
+      "bbc-in",
+      "bbchq"
     ]
   },
   {
-    "company": "Banijay Asia",
+    "company": "Discovery",
     "candidate_slugs": [
-      "banijayasia",
-      "banijay-asia"
+      "discovery",
+      "discoveryindia",
+      "discovery-india",
+      "discoveryin",
+      "discovery-in",
+      "discoveryhq"
     ]
   },
   {
-    "company": "Endemol Shine India",
+    "company": "National Geographic",
     "candidate_slugs": [
-      "endemolshineindia",
-      "endemol-shine-india",
-      "endemolshine"
+      "nationalgeographic",
+      "national-geographic",
+      "nationalgeographicindia",
+      "national-geographic-india",
+      "nationalgeographicin",
+      "national-geographic-in",
+      "nationalgeographichq"
+    ]
+  },
+  {
+    "company": "NBCUniversal",
+    "candidate_slugs": [
+      "nbcuniversal",
+      "nbcuniversalindia",
+      "nbcuniversal-india",
+      "nbcuniversalin",
+      "nbcuniversal-in",
+      "nbcuniversalhq"
+    ]
+  },
+  {
+    "company": "AMC Networks",
+    "candidate_slugs": [
+      "amcnetworks",
+      "amc-networks",
+      "amc",
+      "amcindia",
+      "amc-india",
+      "amcin",
+      "amc-in",
+      "amchq"
+    ]
+  },
+  {
+    "company": "A24",
+    "candidate_slugs": [
+      "a24",
+      "a24india",
+      "a24-india",
+      "a24in",
+      "a24-in",
+      "a24hq"
+    ]
+  },
+  {
+    "company": "Neon",
+    "candidate_slugs": [
+      "neon",
+      "neonindia",
+      "neon-india",
+      "neonin",
+      "neon-in",
+      "neonhq"
+    ]
+  },
+  {
+    "company": "Crunchyroll",
+    "candidate_slugs": [
+      "crunchyroll",
+      "crunchyrollindia",
+      "crunchyroll-india",
+      "crunchyrollin",
+      "crunchyroll-in",
+      "crunchyrollhq"
+    ]
+  },
+  {
+    "company": "Plex",
+    "candidate_slugs": [
+      "plex",
+      "plexindia",
+      "plex-india",
+      "plexin",
+      "plex-in",
+      "plexhq"
+    ]
+  },
+  {
+    "company": "Roku",
+    "candidate_slugs": [
+      "roku",
+      "rokuindia",
+      "roku-india",
+      "rokuin",
+      "roku-in",
+      "rokuhq"
+    ]
+  },
+  {
+    "company": "Vimeo",
+    "candidate_slugs": [
+      "vimeo",
+      "vimeoindia",
+      "vimeo-india",
+      "vimeoin",
+      "vimeo-in",
+      "vimeohq"
     ]
   },
   {
@@ -106,126 +273,58 @@
     "candidate_slugs": [
       "applauseentertainment",
       "applause-entertainment",
-      "applause"
+      "applause",
+      "applauseindia",
+      "applause-india",
+      "applausein",
+      "applause-in",
+      "applausehq"
     ]
   },
   {
-    "company": "T-Series",
+    "company": "Banijay Asia",
     "candidate_slugs": [
-      "tseries"
+      "banijayasia",
+      "banijay-asia",
+      "banijayasiaindia",
+      "banijay-asia-india",
+      "banijayasiain",
+      "banijay-asia-in",
+      "banijayasiahq"
     ]
   },
   {
-    "company": "Yash Raj Films",
+    "company": "Endemol Shine India",
     "candidate_slugs": [
-      "yashrajfilms",
-      "yash-raj-films"
+      "endemolshineindia",
+      "endemol-shine-india",
+      "endemolshine",
+      "endemol-shine",
+      "endemolshinein",
+      "endemol-shine-in",
+      "endemolshinehq"
     ]
   },
   {
-    "company": "Dharma Productions",
+    "company": "Fremantle",
     "candidate_slugs": [
-      "dharmaproductions",
-      "dharma-productions",
-      "dharma"
+      "fremantle",
+      "fremantleindia",
+      "fremantle-india",
+      "fremantlein",
+      "fremantle-in",
+      "fremantlehq"
     ]
   },
   {
-    "company": "Red Chillies Entertainment",
+    "company": "All3Media",
     "candidate_slugs": [
-      "redchilliesentertainment",
-      "red-chillies-entertainment",
-      "redchillies"
-    ]
-  },
-  {
-    "company": "Excel Entertainment",
-    "candidate_slugs": [
-      "excelentertainment",
-      "excel-entertainment",
-      "excel"
-    ]
-  },
-  {
-    "company": "Emmay Entertainment",
-    "candidate_slugs": [
-      "emmayentertainment",
-      "emmay-entertainment",
-      "emmay"
-    ]
-  },
-  {
-    "company": "Balaji Telefilms",
-    "candidate_slugs": [
-      "balajitelefilms",
-      "balaji-telefilms"
-    ]
-  },
-  {
-    "company": "Saregama",
-    "candidate_slugs": [
-      "saregama"
-    ]
-  },
-  {
-    "company": "Pocket Aces",
-    "candidate_slugs": [
-      "pocketaces",
-      "pocket-aces"
-    ]
-  },
-  {
-    "company": "The Viral Fever",
-    "candidate_slugs": [
-      "theviralfever",
-      "the-viral-fever"
-    ]
-  },
-  {
-    "company": "TVF",
-    "candidate_slugs": [
-      "tvf"
-    ]
-  },
-  {
-    "company": "FilterCopy",
-    "candidate_slugs": [
-      "filtercopy"
-    ]
-  },
-  {
-    "company": "Dice Media",
-    "candidate_slugs": [
-      "dicemedia",
-      "dice-media",
-      "dice"
-    ]
-  },
-  {
-    "company": "Only Much Louder",
-    "candidate_slugs": [
-      "onlymuchlouder",
-      "only-much-louder"
-    ]
-  },
-  {
-    "company": "OML",
-    "candidate_slugs": [
-      "oml"
-    ]
-  },
-  {
-    "company": "Conde Nast India",
-    "candidate_slugs": [
-      "condenastindia",
-      "conde-nast-india",
-      "condenast"
-    ]
-  },
-  {
-    "company": "Hearst",
-    "candidate_slugs": [
-      "hearst"
+      "all3media",
+      "all3mediaindia",
+      "all3media-india",
+      "all3mediain",
+      "all3media-in",
+      "all3mediahq"
     ]
   },
   {
@@ -233,21 +332,595 @@
     "candidate_slugs": [
       "vicemedia",
       "vice-media",
-      "vice"
+      "vice",
+      "viceindia",
+      "vice-india",
+      "vicein",
+      "vice-in",
+      "vicehq"
+    ]
+  },
+  {
+    "company": "Vice Studios",
+    "candidate_slugs": [
+      "vicestudios",
+      "vice-studios",
+      "vice",
+      "viceindia",
+      "vice-india",
+      "vicein",
+      "vice-in",
+      "vicehq"
+    ]
+  },
+  {
+    "company": "Sikhya Entertainment",
+    "candidate_slugs": [
+      "sikhyaentertainment",
+      "sikhya-entertainment",
+      "sikhya",
+      "sikhyaindia",
+      "sikhya-india",
+      "sikhyain",
+      "sikhya-in",
+      "sikhyahq"
+    ]
+  },
+  {
+    "company": "Roy Kapur Films",
+    "candidate_slugs": [
+      "roykapurfilms",
+      "roy-kapur-films",
+      "roykapur",
+      "roy-kapur",
+      "roykapurindia",
+      "roy-kapur-india",
+      "roykapurin",
+      "roy-kapur-in",
+      "roykapurhq"
+    ]
+  },
+  {
+    "company": "Excel Entertainment",
+    "candidate_slugs": [
+      "excelentertainment",
+      "excel-entertainment",
+      "excel",
+      "excelindia",
+      "excel-india",
+      "excelin",
+      "excel-in",
+      "excelhq"
+    ]
+  },
+  {
+    "company": "Dharma Productions",
+    "candidate_slugs": [
+      "dharmaproductions",
+      "dharma-productions",
+      "dharma",
+      "dharmaindia",
+      "dharma-india",
+      "dharmain",
+      "dharma-in",
+      "dharmahq"
+    ]
+  },
+  {
+    "company": "Dharmatic Entertainment",
+    "candidate_slugs": [
+      "dharmaticentertainment",
+      "dharmatic-entertainment",
+      "dharmatic",
+      "dharmaticindia",
+      "dharmatic-india",
+      "dharmaticin",
+      "dharmatic-in",
+      "dharmatichq"
+    ]
+  },
+  {
+    "company": "Red Chillies Entertainment",
+    "candidate_slugs": [
+      "redchilliesentertainment",
+      "red-chillies-entertainment",
+      "redchillies",
+      "red-chillies",
+      "redchilliesindia",
+      "red-chillies-india",
+      "redchilliesin",
+      "red-chillies-in",
+      "redchillieshq"
+    ]
+  },
+  {
+    "company": "Yash Raj Films",
+    "candidate_slugs": [
+      "yashrajfilms",
+      "yash-raj-films",
+      "yashraj",
+      "yash-raj",
+      "yashrajindia",
+      "yash-raj-india",
+      "yashrajin",
+      "yash-raj-in",
+      "yashrajhq"
+    ]
+  },
+  {
+    "company": "Emmay Entertainment",
+    "candidate_slugs": [
+      "emmayentertainment",
+      "emmay-entertainment",
+      "emmay",
+      "emmayindia",
+      "emmay-india",
+      "emmayin",
+      "emmay-in",
+      "emmayhq"
+    ]
+  },
+  {
+    "company": "Clean Slate Filmz",
+    "candidate_slugs": [
+      "cleanslatefilmz",
+      "clean-slate-filmz",
+      "cleanslatefilmzindia",
+      "clean-slate-filmz-india",
+      "cleanslatefilmzin",
+      "clean-slate-filmz-in",
+      "cleanslatefilmzhq"
+    ]
+  },
+  {
+    "company": "Tiger Baby",
+    "candidate_slugs": [
+      "tigerbaby",
+      "tiger-baby",
+      "tigerbabyindia",
+      "tiger-baby-india",
+      "tigerbabyin",
+      "tiger-baby-in",
+      "tigerbabyhq"
+    ]
+  },
+  {
+    "company": "Junglee Pictures",
+    "candidate_slugs": [
+      "jungleepictures",
+      "junglee-pictures",
+      "jungleepicturesindia",
+      "junglee-pictures-india",
+      "jungleepicturesin",
+      "junglee-pictures-in",
+      "jungleepictureshq"
+    ]
+  },
+  {
+    "company": "RSVP Movies",
+    "candidate_slugs": [
+      "rsvpmovies",
+      "rsvp-movies",
+      "rsvpmoviesindia",
+      "rsvp-movies-india",
+      "rsvpmoviesin",
+      "rsvp-movies-in",
+      "rsvpmovieshq"
+    ]
+  },
+  {
+    "company": "Balaji Telefilms",
+    "candidate_slugs": [
+      "balajitelefilms",
+      "balaji-telefilms",
+      "balajitelefilmsindia",
+      "balaji-telefilms-india",
+      "balajitelefilmsin",
+      "balaji-telefilms-in",
+      "balajitelefilmshq"
+    ]
+  },
+  {
+    "company": "T-Series",
+    "candidate_slugs": [
+      "tseries",
+      "tseriesindia",
+      "tseries-india",
+      "tseriesin",
+      "tseries-in",
+      "tserieshq"
+    ]
+  },
+  {
+    "company": "Saregama",
+    "candidate_slugs": [
+      "saregama",
+      "saregamaindia",
+      "saregama-india",
+      "saregamain",
+      "saregama-in",
+      "saregamahq"
+    ]
+  },
+  {
+    "company": "Tips Industries",
+    "candidate_slugs": [
+      "tipsindustries",
+      "tips-industries",
+      "tipsindustriesindia",
+      "tips-industries-india",
+      "tipsindustriesin",
+      "tips-industries-in",
+      "tipsindustrieshq"
+    ]
+  },
+  {
+    "company": "Shemaroo",
+    "candidate_slugs": [
+      "shemaroo",
+      "shemarooindia",
+      "shemaroo-india",
+      "shemarooin",
+      "shemaroo-in",
+      "shemaroohq"
+    ]
+  },
+  {
+    "company": "Eros International",
+    "candidate_slugs": [
+      "erosinternational",
+      "eros-international",
+      "erosinternationalindia",
+      "eros-international-india",
+      "erosinternationalin",
+      "eros-international-in",
+      "erosinternationalhq"
+    ]
+  },
+  {
+    "company": "Pocket Aces",
+    "candidate_slugs": [
+      "pocketaces",
+      "pocket-aces",
+      "pocketacesindia",
+      "pocket-aces-india",
+      "pocketacesin",
+      "pocket-aces-in",
+      "pocketaceshq"
+    ]
+  },
+  {
+    "company": "The Viral Fever",
+    "candidate_slugs": [
+      "theviralfever",
+      "the-viral-fever",
+      "theviralfeverindia",
+      "the-viral-fever-india",
+      "theviralfeverin",
+      "the-viral-fever-in",
+      "theviralfeverhq"
+    ]
+  },
+  {
+    "company": "TVF",
+    "candidate_slugs": [
+      "tvf",
+      "tvfindia",
+      "tvf-india",
+      "tvfin",
+      "tvf-in",
+      "tvfhq"
+    ]
+  },
+  {
+    "company": "FilterCopy",
+    "candidate_slugs": [
+      "filtercopy",
+      "filtercopyindia",
+      "filtercopy-india",
+      "filtercopyin",
+      "filtercopy-in",
+      "filtercopyhq"
+    ]
+  },
+  {
+    "company": "Dice Media",
+    "candidate_slugs": [
+      "dicemedia",
+      "dice-media",
+      "dice",
+      "diceindia",
+      "dice-india",
+      "dicein",
+      "dice-in",
+      "dicehq"
+    ]
+  },
+  {
+    "company": "Only Much Louder",
+    "candidate_slugs": [
+      "onlymuchlouder",
+      "only-much-louder",
+      "onlymuchlouderindia",
+      "only-much-louder-india",
+      "onlymuchlouderin",
+      "only-much-louder-in",
+      "onlymuchlouderhq"
+    ]
+  },
+  {
+    "company": "OML",
+    "candidate_slugs": [
+      "oml",
+      "omlindia",
+      "oml-india",
+      "omlin",
+      "oml-in",
+      "omlhq"
+    ]
+  },
+  {
+    "company": "Supari Studios",
+    "candidate_slugs": [
+      "suparistudios",
+      "supari-studios",
+      "supari",
+      "supariindia",
+      "supari-india",
+      "supariin",
+      "supari-in",
+      "suparihq"
+    ]
+  },
+  {
+    "company": "Kulfi Collective",
+    "candidate_slugs": [
+      "kulficollective",
+      "kulfi-collective",
+      "kulficollectiveindia",
+      "kulfi-collective-india",
+      "kulficollectivein",
+      "kulfi-collective-in",
+      "kulficollectivehq"
+    ]
+  },
+  {
+    "company": "Arr\u00e9",
+    "candidate_slugs": [
+      "arr",
+      "arrindia",
+      "arr-india",
+      "arrin",
+      "arr-in",
+      "arrhq"
+    ]
+  },
+  {
+    "company": "Terribly Tiny Tales",
+    "candidate_slugs": [
+      "terriblytinytales",
+      "terribly-tiny-tales",
+      "terriblytinytalesindia",
+      "terribly-tiny-tales-india",
+      "terriblytinytalesin",
+      "terribly-tiny-tales-in",
+      "terriblytinytaleshq"
+    ]
+  },
+  {
+    "company": "Culture Machine",
+    "candidate_slugs": [
+      "culturemachine",
+      "culture-machine",
+      "culturemachineindia",
+      "culture-machine-india",
+      "culturemachinein",
+      "culture-machine-in",
+      "culturemachinehq"
+    ]
+  },
+  {
+    "company": "Spotify",
+    "candidate_slugs": [
+      "spotify",
+      "spotifyindia",
+      "spotify-india",
+      "spotifyin",
+      "spotify-in",
+      "spotifyhq"
+    ]
+  },
+  {
+    "company": "Audible",
+    "candidate_slugs": [
+      "audible",
+      "audibleindia",
+      "audible-india",
+      "audiblein",
+      "audible-in",
+      "audiblehq"
+    ]
+  },
+  {
+    "company": "Pocket FM",
+    "candidate_slugs": [
+      "pocketfm",
+      "pocket-fm",
+      "pocketfmindia",
+      "pocket-fm-india",
+      "pocketfmin",
+      "pocket-fm-in",
+      "pocketfmhq"
+    ]
+  },
+  {
+    "company": "Kuku FM",
+    "candidate_slugs": [
+      "kukufm",
+      "kuku-fm",
+      "kukufmindia",
+      "kuku-fm-india",
+      "kukufmin",
+      "kuku-fm-in",
+      "kukufmhq"
+    ]
+  },
+  {
+    "company": "Pratilipi",
+    "candidate_slugs": [
+      "pratilipi",
+      "pratilipiindia",
+      "pratilipi-india",
+      "pratilipiin",
+      "pratilipi-in",
+      "pratilipihq"
+    ]
+  },
+  {
+    "company": "IVM Podcasts",
+    "candidate_slugs": [
+      "ivmpodcasts",
+      "ivm-podcasts",
+      "ivmpodcastsindia",
+      "ivm-podcasts-india",
+      "ivmpodcastsin",
+      "ivm-podcasts-in",
+      "ivmpodcastshq"
+    ]
+  },
+  {
+    "company": "Headfone",
+    "candidate_slugs": [
+      "headfone",
+      "headfoneindia",
+      "headfone-india",
+      "headfonein",
+      "headfone-in",
+      "headfonehq"
+    ]
+  },
+  {
+    "company": "JioSaavn",
+    "candidate_slugs": [
+      "jiosaavn",
+      "jiosaavnindia",
+      "jiosaavn-india",
+      "jiosaavnin",
+      "jiosaavn-in",
+      "jiosaavnhq"
+    ]
+  },
+  {
+    "company": "Gaana",
+    "candidate_slugs": [
+      "gaana",
+      "gaanaindia",
+      "gaana-india",
+      "gaanain",
+      "gaana-in",
+      "gaanahq"
+    ]
+  },
+  {
+    "company": "Wynk",
+    "candidate_slugs": [
+      "wynk",
+      "wynkindia",
+      "wynk-india",
+      "wynkin",
+      "wynk-in",
+      "wynkhq"
+    ]
+  },
+  {
+    "company": "SoundCloud",
+    "candidate_slugs": [
+      "soundcloud",
+      "soundcloudindia",
+      "soundcloud-india",
+      "soundcloudin",
+      "soundcloud-in",
+      "soundcloudhq"
+    ]
+  },
+  {
+    "company": "Bandcamp",
+    "candidate_slugs": [
+      "bandcamp",
+      "bandcampindia",
+      "bandcamp-india",
+      "bandcampin",
+      "bandcamp-in",
+      "bandcamphq"
+    ]
+  },
+  {
+    "company": "Epidemic Sound",
+    "candidate_slugs": [
+      "epidemicsound",
+      "epidemic-sound",
+      "epidemicsoundindia",
+      "epidemic-sound-india",
+      "epidemicsoundin",
+      "epidemic-sound-in",
+      "epidemicsoundhq"
+    ]
+  },
+  {
+    "company": "Artlist",
+    "candidate_slugs": [
+      "artlist",
+      "artlistindia",
+      "artlist-india",
+      "artlistin",
+      "artlist-in",
+      "artlisthq"
+    ]
+  },
+  {
+    "company": "Conde Nast",
+    "candidate_slugs": [
+      "condenast",
+      "conde-nast",
+      "condenastindia",
+      "conde-nast-india",
+      "condenastin",
+      "conde-nast-in",
+      "condenasthq"
+    ]
+  },
+  {
+    "company": "Conde Nast India",
+    "candidate_slugs": [
+      "condenastindia",
+      "conde-nast-india",
+      "condenast",
+      "conde-nast",
+      "condenastin",
+      "conde-nast-in",
+      "condenasthq"
+    ]
+  },
+  {
+    "company": "Hearst",
+    "candidate_slugs": [
+      "hearst",
+      "hearstindia",
+      "hearst-india",
+      "hearstin",
+      "hearst-in",
+      "hearsthq"
     ]
   },
   {
     "company": "BuzzFeed",
     "candidate_slugs": [
-      "buzzfeed"
-    ]
-  },
-  {
-    "company": "Group Nine",
-    "candidate_slugs": [
-      "groupnine",
-      "group-nine",
-      "nine"
+      "buzzfeed",
+      "buzzfeedindia",
+      "buzzfeed-india",
+      "buzzfeedin",
+      "buzzfeed-in",
+      "buzzfeedhq"
     ]
   },
   {
@@ -255,64 +928,115 @@
     "candidate_slugs": [
       "voxmedia",
       "vox-media",
-      "vox"
+      "vox",
+      "voxindia",
+      "vox-india",
+      "voxin",
+      "vox-in",
+      "voxhq"
     ]
   },
   {
-    "company": "Inshorts",
+    "company": "Vice",
     "candidate_slugs": [
-      "inshorts"
+      "vice",
+      "viceindia",
+      "vice-india",
+      "vicein",
+      "vice-in",
+      "vicehq"
     ]
   },
   {
-    "company": "Dailyhunt",
+    "company": "The Quint",
     "candidate_slugs": [
-      "dailyhunt"
+      "thequint",
+      "the-quint",
+      "thequintindia",
+      "the-quint-india",
+      "thequintin",
+      "the-quint-in",
+      "thequinthq"
     ]
   },
   {
-    "company": "ShareChat",
+    "company": "Scroll",
     "candidate_slugs": [
-      "sharechat"
+      "scroll",
+      "scrollindia",
+      "scroll-india",
+      "scrollin",
+      "scroll-in",
+      "scrollhq"
     ]
   },
   {
-    "company": "Moj",
+    "company": "Newslaundry",
     "candidate_slugs": [
-      "moj"
+      "newslaundry",
+      "newslaundryindia",
+      "newslaundry-india",
+      "newslaundryin",
+      "newslaundry-in",
+      "newslaundryhq"
     ]
   },
   {
-    "company": "Pratilipi",
+    "company": "The Ken",
     "candidate_slugs": [
-      "pratilipi"
+      "theken",
+      "the-ken",
+      "thekenindia",
+      "the-ken-india",
+      "thekenin",
+      "the-ken-in",
+      "thekenhq"
     ]
   },
   {
-    "company": "Kuku FM",
+    "company": "The Morning Context",
     "candidate_slugs": [
-      "kukufm",
-      "kuku-fm"
+      "themorningcontext",
+      "the-morning-context",
+      "themorningcontextindia",
+      "the-morning-context-india",
+      "themorningcontextin",
+      "the-morning-context-in",
+      "themorningcontexthq"
     ]
   },
   {
-    "company": "Pocket FM",
+    "company": "The Caravan",
     "candidate_slugs": [
-      "pocketfm",
-      "pocket-fm"
+      "thecaravan",
+      "the-caravan",
+      "thecaravanindia",
+      "the-caravan-india",
+      "thecaravanin",
+      "the-caravan-in",
+      "thecaravanhq"
     ]
   },
   {
-    "company": "Times Internet",
+    "company": "Mint",
     "candidate_slugs": [
-      "timesinternet",
-      "times-internet"
+      "mint",
+      "mintindia",
+      "mint-india",
+      "mintin",
+      "mint-in",
+      "minthq"
     ]
   },
   {
     "company": "NDTV",
     "candidate_slugs": [
-      "ndtv"
+      "ndtv",
+      "ndtvindia",
+      "ndtv-india",
+      "ndtvin",
+      "ndtv-in",
+      "ndtvhq"
     ]
   },
   {
@@ -320,13 +1044,35 @@
     "candidate_slugs": [
       "indiatodaygroup",
       "india-today-group",
-      "today"
+      "today",
+      "todayindia",
+      "today-india",
+      "todayin",
+      "today-in",
+      "todayhq"
     ]
   },
   {
     "company": "Network18",
     "candidate_slugs": [
-      "network18"
+      "network18",
+      "network18india",
+      "network18-india",
+      "network18in",
+      "network18-in",
+      "network18hq"
+    ]
+  },
+  {
+    "company": "Times Internet",
+    "candidate_slugs": [
+      "timesinternet",
+      "times-internet",
+      "timesinternetindia",
+      "times-internet-india",
+      "timesinternetin",
+      "times-internet-in",
+      "timesinternethq"
     ]
   },
   {
@@ -334,70 +1080,384 @@
     "candidate_slugs": [
       "htmedia",
       "ht-media",
-      "ht"
+      "ht",
+      "htindia",
+      "ht-india",
+      "htin",
+      "ht-in",
+      "hthq"
     ]
   },
   {
-    "company": "The Quint",
+    "company": "The Hindu",
     "candidate_slugs": [
-      "thequint",
-      "the-quint"
+      "thehindu",
+      "the-hindu",
+      "thehinduindia",
+      "the-hindu-india",
+      "thehinduin",
+      "the-hindu-in",
+      "thehinduhq"
     ]
   },
   {
-    "company": "Scroll",
+    "company": "Indian Express",
     "candidate_slugs": [
-      "scroll"
+      "indianexpress",
+      "indian-express",
+      "indianexpressindia",
+      "indian-express-india",
+      "indianexpressin",
+      "indian-express-in",
+      "indianexpresshq"
     ]
   },
   {
-    "company": "Newslaundry",
+    "company": "Business Standard",
     "candidate_slugs": [
-      "newslaundry"
+      "businessstandard",
+      "business-standard",
+      "businessstandardindia",
+      "business-standard-india",
+      "businessstandardin",
+      "business-standard-in",
+      "businessstandardhq"
     ]
   },
   {
-    "company": "The Ken",
+    "company": "Moneycontrol",
     "candidate_slugs": [
-      "theken",
-      "the-ken"
+      "moneycontrol",
+      "moneycontrolindia",
+      "moneycontrol-india",
+      "moneycontrolin",
+      "moneycontrol-in",
+      "moneycontrolhq"
     ]
   },
   {
-    "company": "The Morning Context",
+    "company": "CNBC TV18",
     "candidate_slugs": [
-      "themorningcontext",
-      "the-morning-context"
+      "cnbctv18",
+      "cnbc-tv18",
+      "cnbctv18india",
+      "cnbc-tv18-india",
+      "cnbctv18in",
+      "cnbc-tv18-in",
+      "cnbctv18hq"
+    ]
+  },
+  {
+    "company": "Inshorts",
+    "candidate_slugs": [
+      "inshorts",
+      "inshortsindia",
+      "inshorts-india",
+      "inshortsin",
+      "inshorts-in",
+      "inshortshq"
+    ]
+  },
+  {
+    "company": "Dailyhunt",
+    "candidate_slugs": [
+      "dailyhunt",
+      "dailyhuntindia",
+      "dailyhunt-india",
+      "dailyhuntin",
+      "dailyhunt-in",
+      "dailyhunthq"
+    ]
+  },
+  {
+    "company": "ShareChat",
+    "candidate_slugs": [
+      "sharechat",
+      "sharechatindia",
+      "sharechat-india",
+      "sharechatin",
+      "sharechat-in",
+      "sharechathq"
+    ]
+  },
+  {
+    "company": "Moj",
+    "candidate_slugs": [
+      "moj",
+      "mojindia",
+      "moj-india",
+      "mojin",
+      "moj-in",
+      "mojhq"
     ]
   },
   {
     "company": "YourStory",
     "candidate_slugs": [
-      "yourstory"
+      "yourstory",
+      "yourstoryindia",
+      "yourstory-india",
+      "yourstoryin",
+      "yourstory-in",
+      "yourstoryhq"
     ]
   },
   {
     "company": "Inc42",
     "candidate_slugs": [
-      "inc42"
+      "inc42",
+      "inc42india",
+      "inc42-india",
+      "inc42in",
+      "inc42-in",
+      "inc42hq"
+    ]
+  },
+  {
+    "company": "Entrackr",
+    "candidate_slugs": [
+      "entrackr",
+      "entrackrindia",
+      "entrackr-india",
+      "entrackrin",
+      "entrackr-in",
+      "entrackrhq"
+    ]
+  },
+  {
+    "company": "Brut",
+    "candidate_slugs": [
+      "brut",
+      "brutindia",
+      "brut-india",
+      "brutin",
+      "brut-in",
+      "bruthq"
+    ]
+  },
+  {
+    "company": "Brut India",
+    "candidate_slugs": [
+      "brutindia",
+      "brut-india",
+      "brut",
+      "brutin",
+      "brut-in",
+      "bruthq"
+    ]
+  },
+  {
+    "company": "Thomson Reuters",
+    "candidate_slugs": [
+      "thomsonreuters",
+      "thomson-reuters",
+      "thomsonreutersindia",
+      "thomson-reuters-india",
+      "thomsonreutersin",
+      "thomson-reuters-in",
+      "thomsonreutershq"
+    ]
+  },
+  {
+    "company": "Bloomberg",
+    "candidate_slugs": [
+      "bloomberg",
+      "bloombergindia",
+      "bloomberg-india",
+      "bloombergin",
+      "bloomberg-in",
+      "bloomberghq"
+    ]
+  },
+  {
+    "company": "Financial Times",
+    "candidate_slugs": [
+      "financialtimes",
+      "financial-times",
+      "financialtimesindia",
+      "financial-times-india",
+      "financialtimesin",
+      "financial-times-in",
+      "financialtimeshq"
+    ]
+  },
+  {
+    "company": "The Economist",
+    "candidate_slugs": [
+      "theeconomist",
+      "the-economist",
+      "theeconomistindia",
+      "the-economist-india",
+      "theeconomistin",
+      "the-economist-in",
+      "theeconomisthq"
+    ]
+  },
+  {
+    "company": "Forbes",
+    "candidate_slugs": [
+      "forbes",
+      "forbesindia",
+      "forbes-india",
+      "forbesin",
+      "forbes-in",
+      "forbeshq"
+    ]
+  },
+  {
+    "company": "Fortune",
+    "candidate_slugs": [
+      "fortune",
+      "fortuneindia",
+      "fortune-india",
+      "fortunein",
+      "fortune-in",
+      "fortunehq"
+    ]
+  },
+  {
+    "company": "Business Insider",
+    "candidate_slugs": [
+      "businessinsider",
+      "business-insider",
+      "businessinsiderindia",
+      "business-insider-india",
+      "businessinsiderin",
+      "business-insider-in",
+      "businessinsiderhq"
+    ]
+  },
+  {
+    "company": "Insider",
+    "candidate_slugs": [
+      "insider",
+      "insiderindia",
+      "insider-india",
+      "insiderin",
+      "insider-in",
+      "insiderhq"
+    ]
+  },
+  {
+    "company": "TechCrunch",
+    "candidate_slugs": [
+      "techcrunch",
+      "techcrunchindia",
+      "techcrunch-india",
+      "techcrunchin",
+      "techcrunch-in",
+      "techcrunchhq"
+    ]
+  },
+  {
+    "company": "The Verge",
+    "candidate_slugs": [
+      "theverge",
+      "the-verge",
+      "thevergeindia",
+      "the-verge-india",
+      "thevergein",
+      "the-verge-in",
+      "thevergehq"
+    ]
+  },
+  {
+    "company": "Polygon",
+    "candidate_slugs": [
+      "polygon",
+      "polygonindia",
+      "polygon-india",
+      "polygonin",
+      "polygon-in",
+      "polygonhq"
+    ]
+  },
+  {
+    "company": "IGN",
+    "candidate_slugs": [
+      "ign",
+      "ignindia",
+      "ign-india",
+      "ignin",
+      "ign-in",
+      "ignhq"
+    ]
+  },
+  {
+    "company": "Fandom",
+    "candidate_slugs": [
+      "fandom",
+      "fandomindia",
+      "fandom-india",
+      "fandomin",
+      "fandom-in",
+      "fandomhq"
+    ]
+  },
+  {
+    "company": "Medium",
+    "candidate_slugs": [
+      "medium",
+      "mediumindia",
+      "medium-india",
+      "mediumin",
+      "medium-in",
+      "mediumhq"
+    ]
+  },
+  {
+    "company": "Substack",
+    "candidate_slugs": [
+      "substack",
+      "substackindia",
+      "substack-india",
+      "substackin",
+      "substack-in",
+      "substackhq"
+    ]
+  },
+  {
+    "company": "Ghost",
+    "candidate_slugs": [
+      "ghost",
+      "ghostindia",
+      "ghost-india",
+      "ghostin",
+      "ghost-in",
+      "ghosthq"
     ]
   },
   {
     "company": "Ogilvy",
     "candidate_slugs": [
-      "ogilvy"
+      "ogilvy",
+      "ogilvyindia",
+      "ogilvy-india",
+      "ogilvyin",
+      "ogilvy-in",
+      "ogilvyhq"
     ]
   },
   {
     "company": "WPP",
     "candidate_slugs": [
-      "wpp"
+      "wpp",
+      "wppindia",
+      "wpp-india",
+      "wppin",
+      "wpp-in",
+      "wpphq"
     ]
   },
   {
     "company": "Dentsu",
     "candidate_slugs": [
-      "dentsu"
+      "dentsu",
+      "dentsuindia",
+      "dentsu-india",
+      "dentsuin",
+      "dentsu-in",
+      "dentsuhq"
     ]
   },
   {
@@ -405,73 +1465,161 @@
     "candidate_slugs": [
       "publicisgroupe",
       "publicis-groupe",
-      "publicis"
+      "publicis",
+      "publicisindia",
+      "publicis-india",
+      "publicisin",
+      "publicis-in",
+      "publicishq"
+    ]
+  },
+  {
+    "company": "Publicis Sapient",
+    "candidate_slugs": [
+      "publicissapient",
+      "publicis-sapient",
+      "publicissapientindia",
+      "publicis-sapient-india",
+      "publicissapientin",
+      "publicis-sapient-in",
+      "publicissapienthq"
     ]
   },
   {
     "company": "Leo Burnett",
     "candidate_slugs": [
       "leoburnett",
-      "leo-burnett"
+      "leo-burnett",
+      "leoburnettindia",
+      "leo-burnett-india",
+      "leoburnettin",
+      "leo-burnett-in",
+      "leoburnetthq"
     ]
   },
   {
     "company": "BBDO",
     "candidate_slugs": [
-      "bbdo"
+      "bbdo",
+      "bbdoindia",
+      "bbdo-india",
+      "bbdoin",
+      "bbdo-in",
+      "bbdohq"
     ]
   },
   {
     "company": "DDB Mudra",
     "candidate_slugs": [
       "ddbmudra",
-      "ddb-mudra"
+      "ddb-mudra",
+      "ddbmudraindia",
+      "ddb-mudra-india",
+      "ddbmudrain",
+      "ddb-mudra-in",
+      "ddbmudrahq"
     ]
   },
   {
     "company": "McCann Worldgroup",
     "candidate_slugs": [
       "mccannworldgroup",
-      "mccann-worldgroup"
+      "mccann-worldgroup",
+      "mccannworldgroupindia",
+      "mccann-worldgroup-india",
+      "mccannworldgroupin",
+      "mccann-worldgroup-in",
+      "mccannworldgrouphq"
     ]
   },
   {
     "company": "Havas",
     "candidate_slugs": [
-      "havas"
-    ]
-  },
-  {
-    "company": "Interpublic Group",
-    "candidate_slugs": [
-      "interpublicgroup",
-      "interpublic-group",
-      "interpublic"
-    ]
-  },
-  {
-    "company": "IPG",
-    "candidate_slugs": [
-      "ipg"
+      "havas",
+      "havasindia",
+      "havas-india",
+      "havasin",
+      "havas-in",
+      "havashq"
     ]
   },
   {
     "company": "MullenLowe Lintas",
     "candidate_slugs": [
       "mullenlowelintas",
-      "mullenlowe-lintas"
+      "mullenlowe-lintas",
+      "mullenlowelintasindia",
+      "mullenlowe-lintas-india",
+      "mullenlowelintasin",
+      "mullenlowe-lintas-in",
+      "mullenlowelintashq"
+    ]
+  },
+  {
+    "company": "IPG",
+    "candidate_slugs": [
+      "ipg",
+      "ipgindia",
+      "ipg-india",
+      "ipgin",
+      "ipg-in",
+      "ipghq"
+    ]
+  },
+  {
+    "company": "Mediabrands",
+    "candidate_slugs": [
+      "mediabrands",
+      "mediabrandsindia",
+      "mediabrands-india",
+      "mediabrandsin",
+      "mediabrands-in",
+      "mediabrandshq"
+    ]
+  },
+  {
+    "company": "Tilt Brand Solutions",
+    "candidate_slugs": [
+      "tiltbrandsolutions",
+      "tilt-brand-solutions",
+      "tiltbrandsolutionsindia",
+      "tilt-brand-solutions-india",
+      "tiltbrandsolutionsin",
+      "tilt-brand-solutions-in",
+      "tiltbrandsolutionshq"
+    ]
+  },
+  {
+    "company": "Talented",
+    "candidate_slugs": [
+      "talented",
+      "talentedindia",
+      "talented-india",
+      "talentedin",
+      "talented-in",
+      "talentedhq"
     ]
   },
   {
     "company": "Schbang",
     "candidate_slugs": [
-      "schbang"
+      "schbang",
+      "schbangindia",
+      "schbang-india",
+      "schbangin",
+      "schbang-in",
+      "schbanghq"
     ]
   },
   {
     "company": "FoxyMoron",
     "candidate_slugs": [
-      "foxymoron"
+      "foxymoron",
+      "foxymoronindia",
+      "foxymoron-india",
+      "foxymoronin",
+      "foxymoron-in",
+      "foxymoronhq"
     ]
   },
   {
@@ -479,195 +1627,1176 @@
     "candidate_slugs": [
       "zoomedia",
       "zoo-media",
-      "zoo"
+      "zoo",
+      "zooindia",
+      "zoo-india",
+      "zooin",
+      "zoo-in",
+      "zoohq"
     ]
   },
   {
     "company": "Kinnect",
     "candidate_slugs": [
-      "kinnect"
+      "kinnect",
+      "kinnectindia",
+      "kinnect-india",
+      "kinnectin",
+      "kinnect-in",
+      "kinnecthq"
     ]
   },
   {
     "company": "FCB Kinnect",
     "candidate_slugs": [
       "fcbkinnect",
-      "fcb-kinnect"
+      "fcb-kinnect",
+      "fcbkinnectindia",
+      "fcb-kinnect-india",
+      "fcbkinnectin",
+      "fcb-kinnect-in",
+      "fcbkinnecthq"
+    ]
+  },
+  {
+    "company": "FCB India",
+    "candidate_slugs": [
+      "fcbindia",
+      "fcb-india",
+      "fcb",
+      "fcbin",
+      "fcb-in",
+      "fcbhq"
     ]
   },
   {
     "company": "22feet Tribal Worldwide",
     "candidate_slugs": [
       "22feettribalworldwide",
-      "22feet-tribal-worldwide"
+      "22feet-tribal-worldwide",
+      "22feettribalworldwideindia",
+      "22feet-tribal-worldwide-india",
+      "22feettribalworldwidein",
+      "22feet-tribal-worldwide-in",
+      "22feettribalworldwidehq"
     ]
   },
   {
     "company": "WATConsult",
     "candidate_slugs": [
-      "watconsult"
+      "watconsult",
+      "watconsultindia",
+      "watconsult-india",
+      "watconsultin",
+      "watconsult-in",
+      "watconsulthq"
     ]
   },
   {
     "company": "iProspect",
     "candidate_slugs": [
-      "iprospect"
+      "iprospect",
+      "iprospectindia",
+      "iprospect-india",
+      "iprospectin",
+      "iprospect-in",
+      "iprospecthq"
     ]
   },
   {
     "company": "GroupM",
     "candidate_slugs": [
-      "groupm"
+      "groupm",
+      "groupmindia",
+      "groupm-india",
+      "groupmin",
+      "groupm-in",
+      "groupmhq"
     ]
   },
   {
     "company": "Mindshare",
     "candidate_slugs": [
-      "mindshare"
+      "mindshare",
+      "mindshareindia",
+      "mindshare-india",
+      "mindsharein",
+      "mindshare-in",
+      "mindsharehq"
     ]
   },
   {
     "company": "Wavemaker",
     "candidate_slugs": [
-      "wavemaker"
-    ]
-  },
-  {
-    "company": "MediaCom",
-    "candidate_slugs": [
-      "mediacom"
+      "wavemaker",
+      "wavemakerindia",
+      "wavemaker-india",
+      "wavemakerin",
+      "wavemaker-in",
+      "wavemakerhq"
     ]
   },
   {
     "company": "EssenceMediacom",
     "candidate_slugs": [
-      "essencemediacom"
+      "essencemediacom",
+      "essencemediacomindia",
+      "essencemediacom-india",
+      "essencemediacomin",
+      "essencemediacom-in",
+      "essencemediacomhq"
     ]
   },
   {
     "company": "Madison World",
     "candidate_slugs": [
       "madisonworld",
-      "madison-world"
+      "madison-world",
+      "madisonworldindia",
+      "madison-world-india",
+      "madisonworldin",
+      "madison-world-in",
+      "madisonworldhq"
+    ]
+  },
+  {
+    "company": "Wunderman Thompson",
+    "candidate_slugs": [
+      "wundermanthompson",
+      "wunderman-thompson",
+      "wundermanthompsonindia",
+      "wunderman-thompson-india",
+      "wundermanthompsonin",
+      "wunderman-thompson-in",
+      "wundermanthompsonhq"
+    ]
+  },
+  {
+    "company": "VML",
+    "candidate_slugs": [
+      "vml",
+      "vmlindia",
+      "vml-india",
+      "vmlin",
+      "vml-in",
+      "vmlhq"
+    ]
+  },
+  {
+    "company": "AKQA",
+    "candidate_slugs": [
+      "akqa",
+      "akqaindia",
+      "akqa-india",
+      "akqain",
+      "akqa-in",
+      "akqahq"
+    ]
+  },
+  {
+    "company": "R/GA",
+    "candidate_slugs": [
+      "rga",
+      "rgaindia",
+      "rga-india",
+      "rgain",
+      "rga-in",
+      "rgahq"
+    ]
+  },
+  {
+    "company": "Huge",
+    "candidate_slugs": [
+      "huge",
+      "hugeindia",
+      "huge-india",
+      "hugein",
+      "huge-in",
+      "hugehq"
+    ]
+  },
+  {
+    "company": "MediaMonks",
+    "candidate_slugs": [
+      "mediamonks",
+      "mediamonksindia",
+      "mediamonks-india",
+      "mediamonksin",
+      "mediamonks-in",
+      "mediamonkshq"
+    ]
+  },
+  {
+    "company": "Monks",
+    "candidate_slugs": [
+      "monks",
+      "monksindia",
+      "monks-india",
+      "monksin",
+      "monks-in",
+      "monkshq"
+    ]
+  },
+  {
+    "company": "Jellyfish",
+    "candidate_slugs": [
+      "jellyfish",
+      "jellyfishindia",
+      "jellyfish-india",
+      "jellyfishin",
+      "jellyfish-in",
+      "jellyfishhq"
+    ]
+  },
+  {
+    "company": "Dept",
+    "candidate_slugs": [
+      "dept",
+      "deptindia",
+      "dept-india",
+      "deptin",
+      "dept-in",
+      "depthq"
     ]
   },
   {
     "company": "Edelman",
     "candidate_slugs": [
-      "edelman"
+      "edelman",
+      "edelmanindia",
+      "edelman-india",
+      "edelmanin",
+      "edelman-in",
+      "edelmanhq"
     ]
   },
   {
     "company": "Weber Shandwick",
     "candidate_slugs": [
       "webershandwick",
-      "weber-shandwick"
+      "weber-shandwick",
+      "webershandwickindia",
+      "weber-shandwick-india",
+      "webershandwickin",
+      "weber-shandwick-in",
+      "webershandwickhq"
     ]
   },
   {
     "company": "MSLGroup",
     "candidate_slugs": [
-      "mslgroup"
+      "mslgroup",
+      "mslgroupindia",
+      "mslgroup-india",
+      "mslgroupin",
+      "mslgroup-in",
+      "mslgrouphq"
     ]
   },
   {
     "company": "Genesis BCW",
     "candidate_slugs": [
       "genesisbcw",
-      "genesis-bcw"
+      "genesis-bcw",
+      "genesisbcwindia",
+      "genesis-bcw-india",
+      "genesisbcwin",
+      "genesis-bcw-in",
+      "genesisbcwhq"
+    ]
+  },
+  {
+    "company": "Burson",
+    "candidate_slugs": [
+      "burson",
+      "bursonindia",
+      "burson-india",
+      "bursonin",
+      "burson-in",
+      "bursonhq"
     ]
   },
   {
     "company": "Adfactors PR",
     "candidate_slugs": [
       "adfactorspr",
-      "adfactors-pr"
+      "adfactors-pr",
+      "adfactorsprindia",
+      "adfactors-pr-india",
+      "adfactorsprin",
+      "adfactors-pr-in",
+      "adfactorsprhq"
     ]
   },
   {
-    "company": "Zomato",
+    "company": "FleishmanHillard",
     "candidate_slugs": [
-      "zomato"
+      "fleishmanhillard",
+      "fleishmanhillardindia",
+      "fleishmanhillard-india",
+      "fleishmanhillardin",
+      "fleishmanhillard-in",
+      "fleishmanhillardhq"
     ]
   },
   {
-    "company": "Swiggy",
+    "company": "Ketchum",
     "candidate_slugs": [
-      "swiggy"
+      "ketchum",
+      "ketchumindia",
+      "ketchum-india",
+      "ketchumin",
+      "ketchum-in",
+      "ketchumhq"
     ]
   },
   {
-    "company": "Nykaa",
+    "company": "Golin",
     "candidate_slugs": [
-      "nykaa"
+      "golin",
+      "golinindia",
+      "golin-india",
+      "golinin",
+      "golin-in",
+      "golinhq"
     ]
   },
   {
-    "company": "CRED",
+    "company": "Ogilvy PR",
     "candidate_slugs": [
-      "cred"
+      "ogilvypr",
+      "ogilvy-pr",
+      "ogilvyprindia",
+      "ogilvy-pr-india",
+      "ogilvyprin",
+      "ogilvy-pr-in",
+      "ogilvyprhq"
     ]
   },
   {
-    "company": "Boat",
+    "company": "Avian WE",
     "candidate_slugs": [
-      "boat"
+      "avianwe",
+      "avian-we",
+      "avianweindia",
+      "avian-we-india",
+      "avianwein",
+      "avian-we-in",
+      "avianwehq"
     ]
   },
   {
-    "company": "Mamaearth",
+    "company": "20:20 MSL",
     "candidate_slugs": [
-      "mamaearth"
+      "2020msl",
+      "2020-msl",
+      "2020mslindia",
+      "2020-msl-india",
+      "2020mslin",
+      "2020-msl-in",
+      "2020mslhq"
     ]
   },
   {
-    "company": "Honasa Consumer",
+    "company": "YouTube",
     "candidate_slugs": [
-      "honasaconsumer",
-      "honasa-consumer"
+      "youtube",
+      "youtubeindia",
+      "youtube-india",
+      "youtubein",
+      "youtube-in",
+      "youtubehq"
     ]
   },
   {
-    "company": "Unacademy",
+    "company": "Meta",
     "candidate_slugs": [
-      "unacademy"
+      "meta",
+      "metaindia",
+      "meta-india",
+      "metain",
+      "meta-in",
+      "metahq"
     ]
   },
   {
-    "company": "UpGrad",
+    "company": "ByteDance",
     "candidate_slugs": [
-      "upgrad"
+      "bytedance",
+      "bytedanceindia",
+      "bytedance-india",
+      "bytedancein",
+      "bytedance-in",
+      "bytedancehq"
+    ]
+  },
+  {
+    "company": "TikTok",
+    "candidate_slugs": [
+      "tiktok",
+      "tiktokindia",
+      "tiktok-india",
+      "tiktokin",
+      "tiktok-in",
+      "tiktokhq"
+    ]
+  },
+  {
+    "company": "Snap",
+    "candidate_slugs": [
+      "snap",
+      "snapindia",
+      "snap-india",
+      "snapin",
+      "snap-in",
+      "snaphq"
+    ]
+  },
+  {
+    "company": "Pinterest",
+    "candidate_slugs": [
+      "pinterest",
+      "pinterestindia",
+      "pinterest-india",
+      "pinterestin",
+      "pinterest-in",
+      "pinteresthq"
+    ]
+  },
+  {
+    "company": "Reddit",
+    "candidate_slugs": [
+      "reddit",
+      "redditindia",
+      "reddit-india",
+      "redditin",
+      "reddit-in",
+      "reddithq"
+    ]
+  },
+  {
+    "company": "Discord",
+    "candidate_slugs": [
+      "discord",
+      "discordindia",
+      "discord-india",
+      "discordin",
+      "discord-in",
+      "discordhq"
+    ]
+  },
+  {
+    "company": "Twitch",
+    "candidate_slugs": [
+      "twitch",
+      "twitchindia",
+      "twitch-india",
+      "twitchin",
+      "twitch-in",
+      "twitchhq"
+    ]
+  },
+  {
+    "company": "Canva",
+    "candidate_slugs": [
+      "canva",
+      "canvaindia",
+      "canva-india",
+      "canvain",
+      "canva-in",
+      "canvahq"
+    ]
+  },
+  {
+    "company": "Figma",
+    "candidate_slugs": [
+      "figma",
+      "figmaindia",
+      "figma-india",
+      "figmain",
+      "figma-in",
+      "figmahq"
+    ]
+  },
+  {
+    "company": "Adobe",
+    "candidate_slugs": [
+      "adobe",
+      "adobeindia",
+      "adobe-india",
+      "adobein",
+      "adobe-in",
+      "adobehq"
+    ]
+  },
+  {
+    "company": "Shutterstock",
+    "candidate_slugs": [
+      "shutterstock",
+      "shutterstockindia",
+      "shutterstock-india",
+      "shutterstockin",
+      "shutterstock-in",
+      "shutterstockhq"
+    ]
+  },
+  {
+    "company": "Getty Images",
+    "candidate_slugs": [
+      "gettyimages",
+      "getty-images",
+      "gettyimagesindia",
+      "getty-images-india",
+      "gettyimagesin",
+      "getty-images-in",
+      "gettyimageshq"
+    ]
+  },
+  {
+    "company": "Envato",
+    "candidate_slugs": [
+      "envato",
+      "envatoindia",
+      "envato-india",
+      "envatoin",
+      "envato-in",
+      "envatohq"
+    ]
+  },
+  {
+    "company": "Unsplash",
+    "candidate_slugs": [
+      "unsplash",
+      "unsplashindia",
+      "unsplash-india",
+      "unsplashin",
+      "unsplash-in",
+      "unsplashhq"
+    ]
+  },
+  {
+    "company": "InMobi",
+    "candidate_slugs": [
+      "inmobi",
+      "inmobiindia",
+      "inmobi-india",
+      "inmobiin",
+      "inmobi-in",
+      "inmobihq"
+    ]
+  },
+  {
+    "company": "Glance",
+    "candidate_slugs": [
+      "glance",
+      "glanceindia",
+      "glance-india",
+      "glancein",
+      "glance-in",
+      "glancehq"
+    ]
+  },
+  {
+    "company": "Taboola",
+    "candidate_slugs": [
+      "taboola",
+      "taboolaindia",
+      "taboola-india",
+      "taboolain",
+      "taboola-in",
+      "taboolahq"
+    ]
+  },
+  {
+    "company": "Outbrain",
+    "candidate_slugs": [
+      "outbrain",
+      "outbrainindia",
+      "outbrain-india",
+      "outbrainin",
+      "outbrain-in",
+      "outbrainhq"
+    ]
+  },
+  {
+    "company": "The Trade Desk",
+    "candidate_slugs": [
+      "thetradedesk",
+      "the-trade-desk",
+      "thetradedeskindia",
+      "the-trade-desk-india",
+      "thetradedeskin",
+      "the-trade-desk-in",
+      "thetradedeskhq"
+    ]
+  },
+  {
+    "company": "PubMatic",
+    "candidate_slugs": [
+      "pubmatic",
+      "pubmaticindia",
+      "pubmatic-india",
+      "pubmaticin",
+      "pubmatic-in",
+      "pubmatichq"
+    ]
+  },
+  {
+    "company": "Criteo",
+    "candidate_slugs": [
+      "criteo",
+      "criteoindia",
+      "criteo-india",
+      "criteoin",
+      "criteo-in",
+      "criteohq"
+    ]
+  },
+  {
+    "company": "Cvent",
+    "candidate_slugs": [
+      "cvent",
+      "cventindia",
+      "cvent-india",
+      "cventin",
+      "cvent-in",
+      "cventhq"
+    ]
+  },
+  {
+    "company": "Sprinklr",
+    "candidate_slugs": [
+      "sprinklr",
+      "sprinklrindia",
+      "sprinklr-india",
+      "sprinklrin",
+      "sprinklr-in",
+      "sprinklrhq"
+    ]
+  },
+  {
+    "company": "Hootsuite",
+    "candidate_slugs": [
+      "hootsuite",
+      "hootsuiteindia",
+      "hootsuite-india",
+      "hootsuitein",
+      "hootsuite-in",
+      "hootsuitehq"
+    ]
+  },
+  {
+    "company": "Buffer",
+    "candidate_slugs": [
+      "buffer",
+      "bufferindia",
+      "buffer-india",
+      "bufferin",
+      "buffer-in",
+      "bufferhq"
+    ]
+  },
+  {
+    "company": "Sprout Social",
+    "candidate_slugs": [
+      "sproutsocial",
+      "sprout-social",
+      "sproutsocialindia",
+      "sprout-social-india",
+      "sproutsocialin",
+      "sprout-social-in",
+      "sproutsocialhq"
+    ]
+  },
+  {
+    "company": "Khoros",
+    "candidate_slugs": [
+      "khoros",
+      "khorosindia",
+      "khoros-india",
+      "khorosin",
+      "khoros-in",
+      "khoroshq"
     ]
   },
   {
     "company": "Krafton",
     "candidate_slugs": [
-      "krafton"
+      "krafton",
+      "kraftonindia",
+      "krafton-india",
+      "kraftonin",
+      "krafton-in",
+      "kraftonhq"
     ]
   },
   {
     "company": "Nazara Technologies",
     "candidate_slugs": [
       "nazaratechnologies",
-      "nazara-technologies"
+      "nazara-technologies",
+      "nazara",
+      "nazaraindia",
+      "nazara-india",
+      "nazarain",
+      "nazara-in",
+      "nazarahq"
     ]
   },
   {
     "company": "Games24x7",
     "candidate_slugs": [
-      "games24x7"
+      "games24x7",
+      "games24x7india",
+      "games24x7-india",
+      "games24x7in",
+      "games24x7-in",
+      "games24x7hq"
     ]
   },
   {
     "company": "Dream11",
     "candidate_slugs": [
-      "dream11"
+      "dream11",
+      "dream11india",
+      "dream11-india",
+      "dream11in",
+      "dream11-in",
+      "dream11hq"
     ]
   },
   {
     "company": "MPL",
     "candidate_slugs": [
-      "mpl"
+      "mpl",
+      "mplindia",
+      "mpl-india",
+      "mplin",
+      "mpl-in",
+      "mplhq"
+    ]
+  },
+  {
+    "company": "WinZO",
+    "candidate_slugs": [
+      "winzo",
+      "winzoindia",
+      "winzo-india",
+      "winzoin",
+      "winzo-in",
+      "winzohq"
+    ]
+  },
+  {
+    "company": "Zupee",
+    "candidate_slugs": [
+      "zupee",
+      "zupeeindia",
+      "zupee-india",
+      "zupeein",
+      "zupee-in",
+      "zupeehq"
+    ]
+  },
+  {
+    "company": "Ubisoft",
+    "candidate_slugs": [
+      "ubisoft",
+      "ubisoftindia",
+      "ubisoft-india",
+      "ubisoftin",
+      "ubisoft-in",
+      "ubisofthq"
+    ]
+  },
+  {
+    "company": "Electronic Arts",
+    "candidate_slugs": [
+      "electronicarts",
+      "electronic-arts",
+      "electronicartsindia",
+      "electronic-arts-india",
+      "electronicartsin",
+      "electronic-arts-in",
+      "electronicartshq"
+    ]
+  },
+  {
+    "company": "EA",
+    "candidate_slugs": [
+      "ea",
+      "eaindia",
+      "ea-india",
+      "eain",
+      "ea-in",
+      "eahq"
+    ]
+  },
+  {
+    "company": "Zynga",
+    "candidate_slugs": [
+      "zynga",
+      "zyngaindia",
+      "zynga-india",
+      "zyngain",
+      "zynga-in",
+      "zyngahq"
+    ]
+  },
+  {
+    "company": "Scopely",
+    "candidate_slugs": [
+      "scopely",
+      "scopelyindia",
+      "scopely-india",
+      "scopelyin",
+      "scopely-in",
+      "scopelyhq"
+    ]
+  },
+  {
+    "company": "Supercell",
+    "candidate_slugs": [
+      "supercell",
+      "supercellindia",
+      "supercell-india",
+      "supercellin",
+      "supercell-in",
+      "supercellhq"
+    ]
+  },
+  {
+    "company": "Riot Games",
+    "candidate_slugs": [
+      "riotgames",
+      "riot-games",
+      "riotgamesindia",
+      "riot-games-india",
+      "riotgamesin",
+      "riot-games-in",
+      "riotgameshq"
+    ]
+  },
+  {
+    "company": "Zomato",
+    "candidate_slugs": [
+      "zomato",
+      "zomatoindia",
+      "zomato-india",
+      "zomatoin",
+      "zomato-in",
+      "zomatohq"
+    ]
+  },
+  {
+    "company": "Eternal",
+    "candidate_slugs": [
+      "eternal",
+      "eternalindia",
+      "eternal-india",
+      "eternalin",
+      "eternal-in",
+      "eternalhq"
+    ]
+  },
+  {
+    "company": "Swiggy",
+    "candidate_slugs": [
+      "swiggy",
+      "swiggyindia",
+      "swiggy-india",
+      "swiggyin",
+      "swiggy-in",
+      "swiggyhq"
+    ]
+  },
+  {
+    "company": "Blinkit",
+    "candidate_slugs": [
+      "blinkit",
+      "blinkitindia",
+      "blinkit-india",
+      "blinkitin",
+      "blinkit-in",
+      "blinkithq"
+    ]
+  },
+  {
+    "company": "Zepto",
+    "candidate_slugs": [
+      "zepto",
+      "zeptoindia",
+      "zepto-india",
+      "zeptoin",
+      "zepto-in",
+      "zeptohq"
+    ]
+  },
+  {
+    "company": "Nykaa",
+    "candidate_slugs": [
+      "nykaa",
+      "nykaaindia",
+      "nykaa-india",
+      "nykaain",
+      "nykaa-in",
+      "nykaahq"
+    ]
+  },
+  {
+    "company": "CRED",
+    "candidate_slugs": [
+      "cred",
+      "credindia",
+      "cred-india",
+      "credin",
+      "cred-in",
+      "credhq"
+    ]
+  },
+  {
+    "company": "Boat",
+    "candidate_slugs": [
+      "boat",
+      "boatindia",
+      "boat-india",
+      "boatin",
+      "boat-in",
+      "boathq"
+    ]
+  },
+  {
+    "company": "Honasa Consumer",
+    "candidate_slugs": [
+      "honasaconsumer",
+      "honasa-consumer",
+      "honasa",
+      "honasaindia",
+      "honasa-india",
+      "honasain",
+      "honasa-in",
+      "honasahq"
+    ]
+  },
+  {
+    "company": "Mamaearth",
+    "candidate_slugs": [
+      "mamaearth",
+      "mamaearthindia",
+      "mamaearth-india",
+      "mamaearthin",
+      "mamaearth-in",
+      "mamaearthhq"
+    ]
+  },
+  {
+    "company": "Sugar Cosmetics",
+    "candidate_slugs": [
+      "sugarcosmetics",
+      "sugar-cosmetics",
+      "sugarcosmeticsindia",
+      "sugar-cosmetics-india",
+      "sugarcosmeticsin",
+      "sugar-cosmetics-in",
+      "sugarcosmeticshq"
+    ]
+  },
+  {
+    "company": "Lenskart",
+    "candidate_slugs": [
+      "lenskart",
+      "lenskartindia",
+      "lenskart-india",
+      "lenskartin",
+      "lenskart-in",
+      "lenskarthq"
+    ]
+  },
+  {
+    "company": "Myntra",
+    "candidate_slugs": [
+      "myntra",
+      "myntraindia",
+      "myntra-india",
+      "myntrain",
+      "myntra-in",
+      "myntrahq"
+    ]
+  },
+  {
+    "company": "Flipkart",
+    "candidate_slugs": [
+      "flipkart",
+      "flipkartindia",
+      "flipkart-india",
+      "flipkartin",
+      "flipkart-in",
+      "flipkarthq"
+    ]
+  },
+  {
+    "company": "Meesho",
+    "candidate_slugs": [
+      "meesho",
+      "meeshoindia",
+      "meesho-india",
+      "meeshoin",
+      "meesho-in",
+      "meeshohq"
+    ]
+  },
+  {
+    "company": "PhonePe",
+    "candidate_slugs": [
+      "phonepe",
+      "phonepeindia",
+      "phonepe-india",
+      "phonepein",
+      "phonepe-in",
+      "phonepehq"
+    ]
+  },
+  {
+    "company": "Paytm",
+    "candidate_slugs": [
+      "paytm",
+      "paytmindia",
+      "paytm-india",
+      "paytmin",
+      "paytm-in",
+      "paytmhq"
+    ]
+  },
+  {
+    "company": "Razorpay",
+    "candidate_slugs": [
+      "razorpay",
+      "razorpayindia",
+      "razorpay-india",
+      "razorpayin",
+      "razorpay-in",
+      "razorpayhq"
+    ]
+  },
+  {
+    "company": "Groww",
+    "candidate_slugs": [
+      "groww",
+      "growwindia",
+      "groww-india",
+      "growwin",
+      "groww-in",
+      "growwhq"
+    ]
+  },
+  {
+    "company": "Zerodha",
+    "candidate_slugs": [
+      "zerodha",
+      "zerodhaindia",
+      "zerodha-india",
+      "zerodhain",
+      "zerodha-in",
+      "zerodhahq"
+    ]
+  },
+  {
+    "company": "Unacademy",
+    "candidate_slugs": [
+      "unacademy",
+      "unacademyindia",
+      "unacademy-india",
+      "unacademyin",
+      "unacademy-in",
+      "unacademyhq"
+    ]
+  },
+  {
+    "company": "UpGrad",
+    "candidate_slugs": [
+      "upgrad",
+      "upgradindia",
+      "upgrad-india",
+      "upgradin",
+      "upgrad-in",
+      "upgradhq"
+    ]
+  },
+  {
+    "company": "PhysicsWallah",
+    "candidate_slugs": [
+      "physicswallah",
+      "physicswallahindia",
+      "physicswallah-india",
+      "physicswallahin",
+      "physicswallah-in",
+      "physicswallahhq"
+    ]
+  },
+  {
+    "company": "Duolingo",
+    "candidate_slugs": [
+      "duolingo",
+      "duolingoindia",
+      "duolingo-india",
+      "duolingoin",
+      "duolingo-in",
+      "duolingohq"
+    ]
+  },
+  {
+    "company": "Coursera",
+    "candidate_slugs": [
+      "coursera",
+      "courseraindia",
+      "coursera-india",
+      "courserain",
+      "coursera-in",
+      "courserahq"
+    ]
+  },
+  {
+    "company": "Udemy",
+    "candidate_slugs": [
+      "udemy",
+      "udemyindia",
+      "udemy-india",
+      "udemyin",
+      "udemy-in",
+      "udemyhq"
+    ]
+  },
+  {
+    "company": "Airbnb",
+    "candidate_slugs": [
+      "airbnb",
+      "airbnbindia",
+      "airbnb-india",
+      "airbnbin",
+      "airbnb-in",
+      "airbnbhq"
+    ]
+  },
+  {
+    "company": "Uber",
+    "candidate_slugs": [
+      "uber",
+      "uberindia",
+      "uber-india",
+      "uberin",
+      "uber-in",
+      "uberhq"
+    ]
+  },
+  {
+    "company": "Ola",
+    "candidate_slugs": [
+      "ola",
+      "olaindia",
+      "ola-india",
+      "olain",
+      "ola-in",
+      "olahq"
     ]
   }
 ]
