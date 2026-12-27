@@ -12,6 +12,12 @@
     "url": "https://paramount.bamboohr.com/careers/list"
   },
   {
+    "company": "A24",
+    "ats": "greenhouse",
+    "slug": "a24",
+    "url": "https://boards-api.greenhouse.io/v1/boards/a24/jobs"
+  },
+  {
     "company": "Neon",
     "ats": "lever",
     "slug": "neon",
@@ -24,22 +30,16 @@
     "url": "https://api.ashbyhq.com/posting-api/job-board/neon"
   },
   {
-    "company": "A24",
+    "company": "Crunchyroll",
     "ats": "greenhouse",
-    "slug": "a24",
-    "url": "https://boards-api.greenhouse.io/v1/boards/a24/jobs"
+    "slug": "crunchyroll",
+    "url": "https://boards-api.greenhouse.io/v1/boards/crunchyroll/jobs"
   },
   {
     "company": "Roku",
     "ats": "greenhouse",
     "slug": "roku",
     "url": "https://boards-api.greenhouse.io/v1/boards/roku/jobs"
-  },
-  {
-    "company": "Crunchyroll",
-    "ats": "greenhouse",
-    "slug": "crunchyroll",
-    "url": "https://boards-api.greenhouse.io/v1/boards/crunchyroll/jobs"
   },
   {
     "company": "Excel Entertainment",
@@ -67,27 +67,15 @@
   },
   {
     "company": "Epidemic Sound",
-    "ats": "bamboohr",
-    "slug": "epidemicsound",
-    "url": "https://epidemicsound.bamboohr.com/careers/list"
-  },
-  {
-    "company": "Epidemic Sound",
     "ats": "ashby",
     "slug": "epidemic-sound",
     "url": "https://api.ashbyhq.com/posting-api/job-board/epidemic-sound"
   },
   {
-    "company": "Hearst",
-    "ats": "greenhouse",
-    "slug": "hearst",
-    "url": "https://boards-api.greenhouse.io/v1/boards/hearst/jobs"
-  },
-  {
-    "company": "Hearst",
+    "company": "Epidemic Sound",
     "ats": "bamboohr",
-    "slug": "hearst",
-    "url": "https://hearst.bamboohr.com/careers/list"
+    "slug": "epidemicsound",
+    "url": "https://epidemicsound.bamboohr.com/careers/list"
   },
   {
     "company": "BuzzFeed",
@@ -102,6 +90,12 @@
     "url": "https://boards-api.greenhouse.io/v1/boards/voxmedia/jobs"
   },
   {
+    "company": "Hearst",
+    "ats": "greenhouse",
+    "slug": "hearst",
+    "url": "https://boards-api.greenhouse.io/v1/boards/hearst/jobs"
+  },
+  {
     "company": "Forbes",
     "ats": "greenhouse",
     "slug": "forbes",
@@ -114,10 +108,22 @@
     "url": "https://boards-api.greenhouse.io/v1/boards/insider/jobs"
   },
   {
-    "company": "Substack",
-    "ats": "ashby",
-    "slug": "substack",
-    "url": "https://api.ashbyhq.com/posting-api/job-board/substack"
+    "company": "The Verge",
+    "ats": "greenhouse",
+    "slug": "theverge",
+    "url": "https://boards-api.greenhouse.io/v1/boards/theverge/jobs"
+  },
+  {
+    "company": "Fandom",
+    "ats": "greenhouse",
+    "slug": "fandom",
+    "url": "https://boards-api.greenhouse.io/v1/boards/fandom/jobs"
+  },
+  {
+    "company": "Ghost",
+    "ats": "greenhouse",
+    "slug": "ghost",
+    "url": "https://boards-api.greenhouse.io/v1/boards/ghost/jobs"
   },
   {
     "company": "Ghost",
@@ -126,16 +132,40 @@
     "url": "https://api.ashbyhq.com/posting-api/job-board/ghost"
   },
   {
+    "company": "Substack",
+    "ats": "ashby",
+    "slug": "substack",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/substack"
+  },
+  {
+    "company": "Ogilvy",
+    "ats": "greenhouse",
+    "slug": "ogilvy",
+    "url": "https://boards-api.greenhouse.io/v1/boards/ogilvy/jobs"
+  },
+  {
     "company": "Ogilvy",
     "ats": "bamboohr",
     "slug": "ogilvy",
     "url": "https://ogilvy.bamboohr.com/careers/list"
   },
   {
-    "company": "Wunderman Thompson",
+    "company": "WPP",
     "ats": "greenhouse",
-    "slug": "wundermanthompson",
-    "url": "https://boards-api.greenhouse.io/v1/boards/wundermanthompson/jobs"
+    "slug": "wpp",
+    "url": "https://boards-api.greenhouse.io/v1/boards/wpp/jobs"
+  },
+  {
+    "company": "Mediabrands",
+    "ats": "greenhouse",
+    "slug": "mediabrands",
+    "url": "https://boards-api.greenhouse.io/v1/boards/mediabrands/jobs"
+  },
+  {
+    "company": "Zoo Media",
+    "ats": "greenhouse",
+    "slug": "zoo",
+    "url": "https://boards-api.greenhouse.io/v1/boards/zoo/jobs"
   },
   {
     "company": "Wunderman Thompson",
@@ -144,40 +174,10 @@
     "url": "https://wundermanthompson.bamboohr.com/careers/list"
   },
   {
-    "company": "AKQA",
-    "ats": "greenhouse",
-    "slug": "akqa",
-    "url": "https://boards-api.greenhouse.io/v1/boards/akqa/jobs"
-  },
-  {
-    "company": "R/GA",
-    "ats": "greenhouse",
-    "slug": "rga",
-    "url": "https://boards-api.greenhouse.io/v1/boards/rga/jobs"
-  },
-  {
     "company": "Jellyfish",
     "ats": "ashby",
     "slug": "jellyfish",
     "url": "https://api.ashbyhq.com/posting-api/job-board/jellyfish"
-  },
-  {
-    "company": "Monks",
-    "ats": "greenhouse",
-    "slug": "monks",
-    "url": "https://boards-api.greenhouse.io/v1/boards/monks/jobs"
-  },
-  {
-    "company": "Dept",
-    "ats": "greenhouse",
-    "slug": "dept",
-    "url": "https://boards-api.greenhouse.io/v1/boards/dept/jobs"
-  },
-  {
-    "company": "Weber Shandwick",
-    "ats": "greenhouse",
-    "slug": "webershandwick",
-    "url": "https://boards-api.greenhouse.io/v1/boards/webershandwick/jobs"
   },
   {
     "company": "Golin",
@@ -210,12 +210,6 @@
     "url": "https://boards-api.greenhouse.io/v1/boards/reddit/jobs"
   },
   {
-    "company": "Discord",
-    "ats": "greenhouse",
-    "slug": "discord",
-    "url": "https://boards-api.greenhouse.io/v1/boards/discord/jobs"
-  },
-  {
     "company": "Twitch",
     "ats": "greenhouse",
     "slug": "twitch",
@@ -228,10 +222,22 @@
     "url": "https://api.smartrecruiters.com/v1/companies/canva/postings"
   },
   {
-    "company": "Figma",
+    "company": "Getty Images",
+    "ats": "lever",
+    "slug": "gettyimages",
+    "url": "https://api.lever.co/v0/postings/gettyimages?mode=json"
+  },
+  {
+    "company": "InMobi",
     "ats": "greenhouse",
-    "slug": "figma",
-    "url": "https://boards-api.greenhouse.io/v1/boards/figma/jobs"
+    "slug": "inmobi",
+    "url": "https://boards-api.greenhouse.io/v1/boards/inmobi/jobs"
+  },
+  {
+    "company": "Discord",
+    "ats": "greenhouse",
+    "slug": "discord",
+    "url": "https://boards-api.greenhouse.io/v1/boards/discord/jobs"
   },
   {
     "company": "Glance",
@@ -246,22 +252,16 @@
     "url": "https://glance.breezy.hr/json"
   },
   {
-    "company": "InMobi",
-    "ats": "greenhouse",
-    "slug": "inmobi",
-    "url": "https://boards-api.greenhouse.io/v1/boards/inmobi/jobs"
-  },
-  {
     "company": "Taboola",
     "ats": "greenhouse",
     "slug": "taboola",
     "url": "https://boards-api.greenhouse.io/v1/boards/taboola/jobs"
   },
   {
-    "company": "PubMatic",
+    "company": "Figma",
     "ats": "greenhouse",
-    "slug": "pubmatic",
-    "url": "https://boards-api.greenhouse.io/v1/boards/pubmatic/jobs"
+    "slug": "figma",
+    "url": "https://boards-api.greenhouse.io/v1/boards/figma/jobs"
   },
   {
     "company": "The Trade Desk",
@@ -270,22 +270,10 @@
     "url": "https://boards-api.greenhouse.io/v1/boards/thetradedesk/jobs"
   },
   {
-    "company": "Buffer",
-    "ats": "ashby",
-    "slug": "buffer",
-    "url": "https://api.ashbyhq.com/posting-api/job-board/buffer"
-  },
-  {
-    "company": "Sprout Social",
+    "company": "PubMatic",
     "ats": "greenhouse",
-    "slug": "sproutsocial",
-    "url": "https://boards-api.greenhouse.io/v1/boards/sproutsocial/jobs"
-  },
-  {
-    "company": "Krafton",
-    "ats": "greenhouse",
-    "slug": "kraftonindia",
-    "url": "https://boards-api.greenhouse.io/v1/boards/kraftonindia/jobs"
+    "slug": "pubmatic",
+    "url": "https://boards-api.greenhouse.io/v1/boards/pubmatic/jobs"
   },
   {
     "company": "Hootsuite",
@@ -300,10 +288,28 @@
     "url": "https://api.smartrecruiters.com/v1/companies/hootsuite/postings"
   },
   {
+    "company": "Buffer",
+    "ats": "ashby",
+    "slug": "buffer",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/buffer"
+  },
+  {
+    "company": "Krafton",
+    "ats": "greenhouse",
+    "slug": "kraftonindia",
+    "url": "https://boards-api.greenhouse.io/v1/boards/kraftonindia/jobs"
+  },
+  {
     "company": "Krafton",
     "ats": "greenhouse",
     "slug": "krafton",
     "url": "https://boards-api.greenhouse.io/v1/boards/krafton/jobs"
+  },
+  {
+    "company": "Sprout Social",
+    "ats": "greenhouse",
+    "slug": "sproutsocial",
+    "url": "https://boards-api.greenhouse.io/v1/boards/sproutsocial/jobs"
   },
   {
     "company": "EA",
@@ -324,16 +330,10 @@
     "url": "https://api.ashbyhq.com/posting-api/job-board/supercell"
   },
   {
-    "company": "Eternal",
-    "ats": "lever",
-    "slug": "eternal",
-    "url": "https://api.lever.co/v0/postings/eternal?mode=json"
-  },
-  {
-    "company": "Swiggy",
-    "ats": "smartrecruiters",
-    "slug": "swiggy",
-    "url": "https://api.smartrecruiters.com/v1/companies/swiggy/postings"
+    "company": "Riot Games",
+    "ats": "greenhouse",
+    "slug": "riotgames",
+    "url": "https://boards-api.greenhouse.io/v1/boards/riotgames/jobs"
   },
   {
     "company": "Zepto",
@@ -342,16 +342,28 @@
     "url": "https://zepto.bamboohr.com/careers/list"
   },
   {
+    "company": "Eternal",
+    "ats": "lever",
+    "slug": "eternal",
+    "url": "https://api.lever.co/v0/postings/eternal?mode=json"
+  },
+  {
     "company": "CRED",
     "ats": "lever",
     "slug": "cred",
     "url": "https://api.lever.co/v0/postings/cred?mode=json"
   },
   {
-    "company": "Riot Games",
-    "ats": "greenhouse",
-    "slug": "riotgames",
-    "url": "https://boards-api.greenhouse.io/v1/boards/riotgames/jobs"
+    "company": "Swiggy",
+    "ats": "smartrecruiters",
+    "slug": "swiggy",
+    "url": "https://api.smartrecruiters.com/v1/companies/swiggy/postings"
+  },
+  {
+    "company": "Meesho",
+    "ats": "lever",
+    "slug": "meesho",
+    "url": "https://api.lever.co/v0/postings/meesho?mode=json"
   },
   {
     "company": "Paytm",
@@ -360,10 +372,10 @@
     "url": "https://api.lever.co/v0/postings/paytm?mode=json"
   },
   {
-    "company": "Meesho",
-    "ats": "lever",
-    "slug": "meesho",
-    "url": "https://api.lever.co/v0/postings/meesho?mode=json"
+    "company": "Groww",
+    "ats": "greenhouse",
+    "slug": "groww",
+    "url": "https://boards-api.greenhouse.io/v1/boards/groww/jobs"
   },
   {
     "company": "Unacademy",
@@ -373,8 +385,20 @@
   },
   {
     "company": "Duolingo",
+    "ats": "greenhouse",
+    "slug": "duolingo",
+    "url": "https://boards-api.greenhouse.io/v1/boards/duolingo/jobs"
+  },
+  {
+    "company": "Duolingo",
     "ats": "breezyhr",
     "slug": "duolingo",
     "url": "https://duolingo.breezy.hr/json"
+  },
+  {
+    "company": "Airbnb",
+    "ats": "greenhouse",
+    "slug": "airbnb",
+    "url": "https://boards-api.greenhouse.io/v1/boards/airbnb/jobs"
   }
 ]
